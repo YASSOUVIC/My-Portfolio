@@ -59,12 +59,35 @@
             <span>behance.net/yacine</span>
             </div>
             <div class="btn-box">
-                <a href="#" class="btn">Download CV</a>
-                <a href="#"class="btn">Conatct Me Now!</a>
+                <a href="c:\Users\adsmin\Downloads\CV_Jasson.pdf.pdf" class="btn">Download CV</a>
+                <script> let button=document.querySelector("body a");
+                    button.addEventListener("click",()=>{
+                        alert("succes");
+                    })
+                </script>
+                <a href="C:/Users/adsmin/Downloads/Cv-Yacine%20(1)-pages-pages-pages.pdf"class="btn">My motivation letter!</a>
+                <script> let button1=document.querySelector("body a");
+                    button.addEventListener("click",()=>{
+                        alert("succes");
+                    })
+                
+                    </script>
             </div>
             <div class="social-icons">
-                <a href="#"><i class="fa-brands fa-facebook " style="color: #413bff;"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram " style="color: #553bff;"></i></a>
+                <a href="https://www.facebook.com/abdouvic.drax?locale=fr_FR"><i class="fa-brands fa-facebook " style="color: #413bff;"></i></a>
+                <script>
+                    let button3=document.querySelector("body a");
+                    button.addEventListener("click",()=>{
+                        alert("succes");
+                    })
+                </script>
+                <a href="https://www.instagram.com/yacinovic_abdou/"><i class="fa-brands fa-instagram " style="color: #553bff;"></i></a>
+                <script>
+                    let button4=document.querySelector("body a");
+                    button.addEventListener("click",()=>{
+                        alert("succes");
+                    })
+                </script>
             </div>
         </div>
     </div>
@@ -353,12 +376,13 @@ des factures et la facturation fournisseurs. Technologies : Java
         <span>Ask me any question?</span>
         <h2>Contact Me!</h2>
     </div>
-    <form action="#">
+    <form  method ="POST" action="https://formsubmit.co/yagoubi333yasou@gmail.com">
         <input type="text" placeholder="Your Name">
         <input type="text" placeholder="Your Email">
         <input type="text" placeholder="Your Address">
         <input type="number" placeholder="Your Number">
-        <textarea name="" id="" cols="30" rows="10" placeholder="Your message"></textarea>
+        <textarea name="message"  required  placeholder="Your message"></textarea>
+        <input  type="hidden"  name="_captcha" value="false">
          <div class="btn1-box"  formBtn>
              <button type="sumbit" class="btn">Send Message</button>
          </div>
